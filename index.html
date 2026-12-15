@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelo Moda | Catálogo online</title>
+  <meta name="description" content="Catálogo online com pedido direto pelo WhatsApp. Demonstração Carvalho Labs.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-bar">
+    Demonstração criada pela <a href="https://www.instagram.com/carvalholabs.br" target="_blank" rel="noopener">Carvalho Labs</a>. Todos os dados são fictícios.
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#topo" class="brand" id="brandName">Modelo Moda</a>
+      <button class="cart-btn" id="openCart" aria-label="Abrir carrinho">
+        Carrinho <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="container">
+        <p class="hero__tag">Coleção verão</p>
+        <h1 id="heroTitle">Escolha suas peças e envie o pedido pelo WhatsApp</h1>
+        <p class="hero__text">Monte seu carrinho em poucos toques. Você finaliza a conversa direto com a loja.</p>
+        <a href="#catalogo" class="btn btn--primary">Ver produtos</a>
+      </div>
+    </section>
+
+    <section class="catalog container" id="catalogo">
+      <div class="catalog__head">
+        <h2>Catálogo</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar por categoria"></div>
+      </div>
+      <div class="grid" id="productGrid"></div>
+      <p class="empty" id="emptyMsg" hidden>Nenhum produto nesta categoria.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="assets/logo-carvalho-labs.png" alt="Logo Carvalho Labs" class="footer__logo" width="48" height="48">
+      <p>Site criado pela <strong>Carvalho Labs</strong>. Tecnologia que transforma negócios.</p>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Carrinho de compras">
+    <div class="drawer__head">
+      <h2>Seu pedido</h2>
+      <button class="icon-btn" id="closeCart" aria-label="Fechar carrinho">&times;</button>
+    </div>
+    <ul class="cart-list" id="cartList"></ul>
+    <p class="empty" id="cartEmpty">Seu carrinho está vazio.</p>
+    <div class="drawer__foot">
+      <div class="total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <label class="field">
+        <span>Seu nome</span>
+        <input type="text" id="customerName" placeholder="Como podemos te chamar?" autocomplete="name">
+      </label>
+      <button class="btn btn--whats" id="sendOrder" disabled>Enviar pedido pelo WhatsApp</button>
+      <button class="btn btn--ghost" id="clearCart">Limpar carrinho</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
